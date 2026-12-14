@@ -12,6 +12,9 @@ o.bind("SUPER + SHIFT + M", "Tidal", { webapp = "https://tidal.com/" })
 
 o.bind("SUPER + SHIFT + PERIOD", "1Password", { omarchy = "1password" })
 
+-- Herdr app instead of herdr in a terminal
+o.rebind("SUPER + CTRL + RETURN", "Herdr", { launch = "herdr-app", focus = "^herdr-app$" })
+
 -- Vim-style focus movement
 o.bind("SUPER + SHIFT + H", "Focus left", hl.dsp.focus({ direction = "l" }))
 o.bind("SUPER + SHIFT + J", "Focus down", hl.dsp.focus({ direction = "d" }))
