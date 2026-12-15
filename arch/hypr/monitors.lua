@@ -39,3 +39,5 @@
 -- Kept from your earlier monitors.lua, which is saved as monitors.lua.bak.1796765360.
 hl.monitor({ output = "", mode = "5120x2880@60", position = "auto", scale = "auto" })
 hl.monitor({ output = "DP-2", mode = "preferred", position = "auto", scale = 1, mirror = "eDP-1" })
+-- The 5K can also land on DP-2; a desc rule wins over the port rule above.
+hl.monitor({ output = "desc:ASUSTek COMPUTER INC PA27JCV", mode = "5120x2880@60", position = "auto", scale = "auto" })
