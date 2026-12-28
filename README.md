@@ -5,8 +5,11 @@ Using [RCM](http://thoughtbot.github.io/rcm/rcm.7.html).
 ## New computer setup instructions
 
 - `ssh-keygen -t ed25519` and allow in GitHub
-- Clone dotfiles repos down to `~/Code/opensource`
-- Run `rcup`
+- Clone dotfiles repos down to `~/Code/opensource`:
+  - `git clone git@github.com:thoughtbot/dotfiles.git ~/Code/opensource/tb-dotfiles`
+  - `git clone git@github.com:tute/dotfiles.git ~/Code/opensource/dotfiles`
+- Run `env RCRC=$HOME/Code/opensource/dotfiles/rcrc rcup`. This links `~/.rcrc`,
+  so plain `rcup` works from then on. It also installs and updates Vim plugins.
 - Run `./macos-defaults.sh` (macOS system preferences & animations)
 - In `~/.config/nvim/init.vim`:
 ```

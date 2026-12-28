@@ -1,2 +1,2 @@
-EXCLUDES="*.md *.sh LICENSE CODEOWNERS hushlogin railsrc"
+EXCLUDES="*.md *.sh LICENSE CODEOWNERS hushlogin railsrc arch obsidian nohup.out nvim.log"
 DOTFILES_DIRS="$HOME/Code/opensource/dotfiles $HOME/Code/opensource/tb-dotfiles"
